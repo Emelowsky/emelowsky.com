@@ -36,3 +36,4 @@ footer a{color:var(--muted)}footer a:hover{color:var(--text)}
 .promo{display:none;background:linear-gradient(90deg,#3a2a00,#1e1e1e);border-bottom:1px solid #FFC428;text-align:center;padding:10px 20px;font-size:16px}
 .promo b{color:#FFC428}.promo a{color:#FFC428;font-weight:700}
 code{background:#0d0d0d;border:1px solid var(--line);border-radius:4px;padding:1px 6px;font-size:14px;word-break:break-all}
+code.repo{display:block;margin:-4px 0 12px;padding:8px 12px;font-size:13px;line-height:1.5;user-select:all;word-break:normal;overflow-wrap:anywhere}
